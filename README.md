@@ -2,14 +2,10 @@
 
 I build systems at the intersection of **software, hardware, and human performance**.
 
-I'm a Software Engineering student at the University of Calgary focused on turning real-world movement into actionable data. My work spans from embedded IoT systems to ML-powered applications such as my MMA workout tracker. Currently, I'm an SDE Intern at Lightbulb Analytics (AssetWorks). I'm building high-scale telematics solutions for vehicle fleets, working on an event-driven architecture that processes vehicle data via MQTT, Azure IoT Hub, and Apache Kafka.
-
-My current focus and what I'm currently learning:
-- Backend: Processing real-time streams with Kafka and managing data in MongoDB.
-- Frontend/Mobile: Architecting interfaces for fleet management using React, Node.js (Express/Fastify), and Expo (React Native).
-- State & Forms: Leveraging React Query and React Hook Form to build responsive, data-heavy dashboards.
+I'm a Software Engineering student at the University of Calgary focused on turning real-world movement into actionable data. My work spans from embedded IoT systems to ML-powered applications such as my MMA workout tracker. Currently, I'm an SDE Intern at Lightbulb Analytics (AssetWorks)
 
 ---
+
 What I'm building: 
 - 🥊 **MMA-Tracker**  
   → Turning fight training into measurable insights using ML  
